@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "include": [
+        "/*"
+    ],
+    "exclude": [
+        "/assets/*",
+        "/favicon.ico",
+        "/*.png",
+        "/*.jpg",
+        "/*.jpeg",
+        "/*.svg",
+        "/*.webp"
+    ]
+}
